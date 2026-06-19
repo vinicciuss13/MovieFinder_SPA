@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <p class="tag">Catálogo de Filmes e Séries</p>
+            <h1>MovieFinder</h1>
+            <p class="subtitle">
+                Pesquise por filmes e séries e veja informações como título, ano, gênero, sinopse e imagem.
+            </p>
+
+            <form id="search-form" class="search-box">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    placeholder="Digite o nome de um filme ou série..."
+                    autocomplete="off"
+                >
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <section id="message-area" class="message-area"></section>
+
+        <section id="results" class="results"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
